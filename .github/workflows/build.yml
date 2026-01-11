@@ -22,7 +22,7 @@ jobs:
           make package
 
       - name: Upload .deb
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: tweak-deb
           path: ./packages/*.deb
