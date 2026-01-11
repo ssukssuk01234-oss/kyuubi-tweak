@@ -2,6 +2,6 @@ Package: com.kyuubi.animalcompanypatch
 Name: AnimalCompanyPatch
 Version: 1.0
 Architecture: iphoneos-arm
-Maintainer: Kyuubi <you@example.com>
+Maintainer: Kyuubi <ssukssuk01234@gmail.com>
 Description: Patch for Animal Company (Wooster Games)
 Depends: mobilesubstrate
