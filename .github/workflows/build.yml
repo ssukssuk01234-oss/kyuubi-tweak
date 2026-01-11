@@ -16,6 +16,10 @@ jobs:
           git clone --depth=1 https://github.com/theos/theos.git ~/theos
           export THEOS=~/theos
 
+      - name: Install Theos dependencies
+        run: |
+          brew install dpkg perl
+
       - name: Build tweak
         run: |
           export THEOS=~/theos
